@@ -190,45 +190,47 @@ will likely refine your design to make your implementation easier to use.
     - The component is a single cup of coffee and its purpose is to model making a cup of coffee, 
     and allow for common actions that would normally be done to coffee to be performed on it. 
   - **Kernel Methods**:
-    - `addIngredient(ingredient)`
-    - `removeIngredient(ingredient)`
-    - `newInstance ()`
+    - void addIngredient(String ingredient): adds a single ingredient
+    - String removeIngredient(String ingredient): removes a single ingredient and returns the ingredient that was removed
+    - void newInstance(): creates an instance of a default Coffee object
   - **Secondary Methods**:
-    - 
+    - int drink(int amount): reduces the volume of the coffee by a certain amount
+    - boolean hasIngredient(String ingredient): checks if a certain ingredient is present in the coffee
+    - void latteArt(String shape): adds a foam shape to the coffee object
   - **Additional Considerations** (*note*: "I don't know" is an acceptable
     answer for each of the following questions):
     - Would this component be mutable? Answer and explain:
-      - 
+      - Yes, as coffee in the real world is constantly changing. Every action needing a new coffee object sounds awful.
     - Would this component rely on any internal classes (e.g., `Map.Pair`)?
       Answer and explain:
-      - 
+      - Yes, as it would be more convenient to organize multiple data types with something like an array 
     - Would this component need any enums or constants (e.g.,
       `Program.Instruction`)? Answer and explain:
-      - 
+      - I don't know
     - Can you implement your secondary methods using your kernel methods?
       Answer, explain, and give at least one example:
-      - 
+      - Yes, as 
 
-- Component Design #2: <!-- TODO: give component a name then delete this comment -->
+- Component Design #2: 
   - **Description**:
-    - <!-- TODO: describe your component then delete this comment -->
+    - 
   - **Kernel Methods**:
-    - <!-- TODO: list kernel methods then delete this comment -->
+    - 
   - **Secondary Methods**:
-    - <!-- TODO: list secondary methods then delete this comment -->
+    -
   - **Additional Considerations** (*note*: "I don't know" is an acceptable
     answer for each of the following questions):
     - Would this component be mutable? Answer and explain:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - 
     - Would this component rely on any internal classes (e.g., `Map.Pair`)?
       Answer and explain:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - 
     - Would this component need any enums or constants (e.g.,
       `Program.Instruction`)? Answer and explain:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - 
     - Can you implement your secondary methods using your kernel methods?
       Answer, explain, and give at least one example:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - 
 
 - Component Design #3: <!-- TODO: give component a name then delete this comment -->
   - **Description**:
@@ -249,7 +251,7 @@ will likely refine your design to make your implementation easier to use.
       - <!-- TODO: provide an argument then delete this comment -->
     - Can you implement your secondary methods using your kernel methods?
       Answer, explain, and give at least one example:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - 
 
 ## Post-Assignment
 
@@ -307,11 +309,7 @@ all your work is there before submitting. For future assignments, you will
 just be submitting a link to a pull request. This will be the only time
 you have to submit any PDFs.
 
-<!-- TODO: upload a PDF of this document and the CHANGELOG to Carmen then delete this comment -->
-
 ### Peer Review
-
-<!-- TODO: review the peer review guidelines then delete this comment -->
 
 Following the completion of this assignment, you will be assigned three
 students' component brainstorming assignments for review. Your job during the
